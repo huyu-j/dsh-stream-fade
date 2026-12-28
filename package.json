@@ -1,6 +1,9 @@
 {
   "name": "dsh-stream-fade",
-  "version": "1.0.0-alpha.3",
+  "version": "1.0.0-alpha.4",
+  "engines": {
+    "dsh": "0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1"
+  },
   "description": "自定义对话宽度、用户消息入场和回复动画，支持智能跟随、长回复增量排版和历史正文按需加载。",
   "type": "module",
   "license": "MIT",
