@@ -11,6 +11,13 @@
 
 **性能实测（历史数据）**：长会话桌面实测中（Stream Fade 0.23.0，非当前版本实测），开启插件后平均点击延迟降低 74.8%–83.8%，DSH 0.4.0-rc.1 下页面 DOM 元素数减少 80.6%。详见下文「性能实测（历史数据）」。
 
+## 界面预览
+
+<p align="center">
+  <img src="assets/screenshots/settings-width-and-send.png" width="400" alt="对话排版与消息发送设置">
+  <img src="assets/screenshots/settings-output-and-performance.png" width="400" alt="输出动画与长会话设置">
+</p>
+
 ## 安装
 
 请先核对 DSH 桌面版版本。Alpha 4 的[兼容性与更新](#兼容性与更新)说明列出了已测试的版本。
